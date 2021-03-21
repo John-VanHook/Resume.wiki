@@ -6,7 +6,7 @@
 
 Bose Corporation – Framingham, Ma	2/2014 – 9/2020   
 
-Due the nature of fast paced nature of Consumer Electronics, organizations are within Bose redefined frequently. Once a product is released, the resources (engineers) are redistributed to fill the needs of 'the next big thing'.
+Due the fast paced nature of Consumer Electronics, organizations are within Bose redefined frequently. Once a product is released, the resources (engineers) are redistributed to fill the needs of 'the next big thing'.
 
 > **ASD**: Automotive Systems Division (Consultant - 60 days) 
 Develope clear box test harness for the ASD group. This test tool allows developers to conduct pre-check-in a sanity test.  

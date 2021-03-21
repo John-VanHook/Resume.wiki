@@ -1,4 +1,4 @@
-# Expanded employment History for John R. Van Hook
+# Detailed Resume John R. Van Hook
 
 
 ### Senior Embedded Software Engineer / Tech Lead / Manager
